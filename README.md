@@ -4,7 +4,7 @@
 
   <h1>CÓDIGO SALVAJE</h1>
   <p><strong>CÓDIGO SIN LÍMITES &nbsp;|&nbsp; IDEAS SALVAJES &nbsp;|&nbsp; RESULTADOS REALES</strong></p>
-  <p><em>Код без границ • Дикие идеи • Реальные результаты</em></p>
+  <p><em>Limitless Code &bull; Savage Ideas &bull; Real Results</em></p>
 
   <p align="center">
     <a href="https://t.me/your_telegram"><img src="https://img.shields.io/badge/Telegram-Contact_in_TG-00E676?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d11" /></a>
@@ -16,49 +16,49 @@
 
 ---
 
-### О студии & Lead Architect
+### About & Leadership
 
-Меня зовут **Игорь (`@IceMelisa`)** — основатель и Lead Software Architect в **CÓDIGO SALVAJE**.
+I am **Igor (`@IceMelisa`)** — Founder & Lead Software Architect at **CÓDIGO SALVAJE**.
 
-Специализируюсь на проектировании и разработке отказоустойчивых цифровых систем, высоконагруженного бэкенда и комплексных веб-платформ под ключ:
+I specialize in designing and engineering mission-critical digital systems, high-concurrency backends, and full-scale enterprise web applications:
 
-- **High-Load Backend & Microservices**: Проектирование REST/GraphQL/gRPC API, распределенные очереди задач, кэширование и оптимизация производительности (Python, FastAPI, Django, NestJS, Redis, PostgreSQL).
-- **Cybersecurity Suite**: Инфраструктурная защита от сетевых атак, Rate Limiting, санитизация входных данных, предотвращение утечек и RBAC-безопасность.
-- **Enterprise Frontend**: Высокопроизводительные интерфейсы на Next.js (App Router, Turbopack) и TailwindCSS.
-- **Fullstack под ключ**: От архитектурного проектирования и базы данных до CI/CD автоматизации, Docker-контейнеризации и мониторинга в Production.
+- **High-Load Backend & Distributed Systems**: Scalable REST, GraphQL, and gRPC APIs, distributed asynchronous task queues, in-memory caching, and database query optimization (Python, FastAPI, Django, NestJS, Redis, PostgreSQL).
+- **Cybersecurity & Infrastructure Hardening**: Enterprise-grade rate limiting, data sanitization, anti-bot mitigation, brute-force protection, and granular Role-Based Access Control (RBAC).
+- **High-Performance Frontend**: Fluid, conversion-driven web applications built on Next.js (App Router, Turbopack) and TailwindCSS.
+- **End-to-End Delivery**: Complete project lifecycle ownership from architectural blueprint and data modeling to automated CI/CD pipelines, Docker containerization, and production monitoring.
 
 ---
 
-### Избранные проекты & Архитектурные кейсы
+### Featured Architecture & Commercial Cases
 
 <table>
   <tr>
     <td width="50%">
       <h3 align="center">OmniLang Academy & EdTech SaaS</h3>
       <p align="center">
-        Цифровая экосистема и платформа управления для языковых академий.
+        Full-scale digital education ecosystem and management platform for language academies.
       </p>
       <ul>
-        <li><strong>5 изолированных ролей</strong>: Директор (финансовая аналитика), CRM-воронка продаж, Учебный журнал, Преподаватель, Личный кабинет студента</li>
-        <li><strong>LogBook & MyStat</strong>: Учебные пары по времени, журнал посещаемости в один клик, 12-балльная шкала оценивания и геймификация</li>
-        <li><strong>CEFR Diagnostic Engine</strong>: Диагностика уровня языка с анализом 4 ключевых компетенций и выдачей сертификата</li>
+        <li><strong>5 Isolated Role Workspaces</strong>: Executive Dashboard (revenue/financial metrics), Sales CRM pipeline, Academic Coordinator Journal, Instructor LogBook, and Student MyStat Diary</li>
+        <li><strong>LogBook & Attendance Matrix</strong>: Time-slotted lesson pairs, single-click attendance logging, 12-point performance grading, and gamified reward coins</li>
+        <li><strong>CEFR Diagnostic Suite</strong>: Automated language placement engine with 4-competency breakdown and dynamic certificate issuance</li>
       </ul>
       <p align="center">
-        <code>Next.js 16</code> • <code>NestJS</code> • <code>PostgreSQL</code> • <code>Prisma</code> • <code>Zustand</code>
+        <code>Next.js 16</code> &bull; <code>NestJS</code> &bull; <code>PostgreSQL</code> &bull; <code>Prisma</code> &bull; <code>Zustand</code>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">ApexGuard Security Gateway</h3>
+      <h3 align="center">ApexGuard Cyber-Security Gateway</h3>
       <p align="center">
-        Высокопроизводительный шлюз безопасности и антибот-прокси.
+        High-throughput security gateway and reverse proxy with intelligent traffic filtering.
       </p>
       <ul>
-        <li>Sliding Window Rate Limiting (120 req/min) на базе Redis</li>
-        <li>Автоматическая фильтрация SQLi, XSS, Path Traversal и парсинг бот-сигнатур</li>
-        <li>Zero-Trust JWT аутентификация и защита от подбора паролей</li>
+        <li>Distributed Sliding Window Rate Limiting (120 req/min) powered by Redis</li>
+        <li>Automated detection and blocking of SQLi, XSS, Path Traversal, and malicious bot signatures</li>
+        <li>Zero-Trust JWT authentication with automated IP reputation and brute-force mitigation</li>
       </ul>
       <p align="center">
-        <code>FastAPI</code> • <code>Redis</code> • <code>Docker</code> • <code>Nginx</code> • <code>PyTest</code>
+        <code>FastAPI</code> &bull; <code>Redis</code> &bull; <code>Docker</code> &bull; <code>Nginx</code> &bull; <code>PyTest</code>
       </p>
     </td>
   </tr>
@@ -66,29 +66,29 @@
     <td width="50%">
       <h3 align="center">SavagePay Fintech Engine</h3>
       <p align="center">
-        Мультивалютный платежный микросервис с обработкой транзакций.
+        Multi-currency payment microservice with resilient transactional processing.
       </p>
       <ul>
-        <li>Гарантированная идемпотентность финансовых операций (Idempotency-Key)</li>
-        <li>Асинхронный диспетчер Webhook-событий с экспоненциальным Retry</li>
-        <li>Автоматическая генерация фискальных документов и счетов в PDF</li>
+        <li>Guaranteed financial idempotency via Idempotency-Key validation</li>
+        <li>Asynchronous Webhook event dispatcher with exponential backoff and retry mechanisms</li>
+        <li>Automated fiscal receipt generation, PDF invoicing, and audit logging</li>
       </ul>
       <p align="center">
-        <code>Python</code> • <code>Celery</code> • <code>PostgreSQL</code> • <code>RabbitMQ</code>
+        <code>Python</code> &bull; <code>Celery</code> &bull; <code>PostgreSQL</code> &bull; <code>RabbitMQ</code>
       </p>
     </td>
     <td width="50%">
       <h3 align="center">PulseMetric Realtime Streamer</h3>
       <p align="center">
-        WebSocket-платформа для стриминга бизнес-метрик и телеметрии.
+        High-frequency bidirectional WebSocket telemetry and analytics dashboard.
       </p>
       <ul>
-        <li>Двусторонний обмен данными через WebSockets / Socket.io</li>
-        <li>Экспорт аналитических реестров в Excel/CSV с кодировкой UTF-8 BOM</li>
-        <li>Интерфейс с поддержкой Dark/Light режимов и графиками высокой плотности</li>
+        <li>Real-time data streaming and state synchronization via WebSockets and Socket.io</li>
+        <li>Automated data pipeline exporting analytical registries to Excel/CSV with UTF-8 BOM encoding</li>
+        <li>High-density charting interface with native Dark and Light mode support</li>
       </ul>
       <p align="center">
-        <code>TypeScript</code> • <code>Socket.io</code> • <code>Next.js</code> • <code>Chart.js</code>
+        <code>TypeScript</code> &bull; <code>Socket.io</code> &bull; <code>Next.js</code> &bull; <code>Chart.js</code>
       </p>
     </td>
   </tr>
@@ -96,7 +96,7 @@
 
 ---
 
-### Технологический стек
+### Core Technology Stack
 
 <div align="center">
 
@@ -112,7 +112,7 @@
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 </p>
 
-#### Frontend & Web
+#### Frontend & Modern Web
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -141,19 +141,17 @@
 
 ---
 
-### Контакты & Сотрудничество
+### Commercial Inquiries & Contact
+
+Available for technical leadership, high-load backend engineering, enterprise web development, and digital product consulting:
 
 - **Telegram**: [@your_telegram](https://t.me/your_telegram)
 - **Email**: [your-email@example.com](mailto:your-email@example.com)
-- **Формат**: Remote (Казахстан / Worldwide)
-
-<div align="center">
-  <p><strong>CÓDIGO SALVAJE © 2026 • CÓDIGO SIN LÍMITES | IDEAS SALVAJES | RESULTADOS REALES</strong></p>
-</div>
+- **Engagement Model**: Remote / Worldwide Contracts
 
 ---
 
 <div align="center">
-  <p><sub><strong>© 2026 Igor (IceMelisa) & CÓDIGO SALVAJE • All Rights Reserved.</strong></sub><br/>
-  <sub><em>Дизайн, брендинг и структура защищены авторским правом. Любое копирование и плагиат преследуются по закону (DMCA).</em></sub></p>
+  <p><sub><strong>&copy; 2026 Igor (IceMelisa) &bull; C&Oacute;DIGO SALVAJE. All rights reserved.</strong></sub><br/>
+  <sub><em>The visual identity, branding, architecture, and content of this profile are protected under international copyright law. Unauthorized duplication or redistribution is strictly prohibited.</em></sub></p>
 </div>
