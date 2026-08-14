@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./codigo_salvaje.jpg" width="320" style="border-radius: 20px;" alt="CÓDIGO SALVAJE" />
+  <img src="./image.png" width="320" style="border-radius: 20px;" alt="CÓDIGO SALVAJE" />
 
   <h1>CÓDIGO SALVAJE</h1>
   <p><strong>CÓDIGO SIN LÍMITES &nbsp;|&nbsp; IDEAS SALVAJES &nbsp;|&nbsp; RESULTADOS REALES</strong></p>
