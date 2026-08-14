@@ -150,3 +150,10 @@
 <div align="center">
   <p><strong>CÓDIGO SALVAJE © 2026 • CÓDIGO SIN LÍMITES | IDEAS SALVAJES | RESULTADOS REALES</strong></p>
 </div>
+
+---
+
+<div align="center">
+  <p><sub><strong>© 2026 Igor (IceMelisa) & CÓDIGO SALVAJE • All Rights Reserved.</strong></sub><br/>
+  <sub><em>Дизайн, брендинг и структура защищены авторским правом. Любое копирование и плагиат преследуются по закону (DMCA).</em></sub></p>
+</div>
