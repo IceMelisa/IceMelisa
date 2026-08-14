@@ -1,62 +1,61 @@
 <div align="center">
 
-  <!-- BRAND LOGO -->
-  <img src="https://raw.githubusercontent.com/IceMelisa/language_school/main/web/public/images/codigo_salvaje.jpg" width="340" style="border-radius: 24px;" alt="CÓDIGO SALVAJE" />
+  <img src="./codigo_salvaje.jpg" width="320" style="border-radius: 20px;" alt="CÓDIGO SALVAJE" />
 
-  <h1>⚡ CÓDIGO SALVAJE ⚡</h1>
+  <h1>CÓDIGO SALVAJE</h1>
   <p><strong>CÓDIGO SIN LÍMITES &nbsp;|&nbsp; IDEAS SALVAJES &nbsp;|&nbsp; RESULTADOS REALES</strong></p>
   <p><em>Код без границ • Дикие идеи • Реальные результаты</em></p>
 
   <p align="center">
-    <a href="https://t.me/your_telegram"><img src="https://img.shields.io/badge/Telegram-💬%20Написать%20в%20TG-00E676?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d11" /></a>
-    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-✉️%20Обсудить%20проект-76FF03?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d0d11" /></a>
-    <a href="https://github.com/IceMelisa"><img src="https://img.shields.io/badge/GitHub-💻%20IceMelisa-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=0d0d11" /></a>
+    <a href="https://t.me/your_telegram"><img src="https://img.shields.io/badge/Telegram-Contact_in_TG-00E676?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d11" /></a>
+    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Discuss_Project-76FF03?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d0d11" /></a>
+    <a href="https://github.com/IceMelisa"><img src="https://img.shields.io/badge/GitHub-IceMelisa-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=0d0d11" /></a>
   </p>
 
 </div>
 
 ---
 
-### 👑 О студии & Lead Architect
+### О студии & Lead Architect
 
 Меня зовут **Игорь (`@IceMelisa`)** — основатель и Lead Software Architect в **CÓDIGO SALVAJE**.
 
-Мы разрабатываем **хищные, скоростные и отказоустойчивые цифровые продукты**: от высоконагруженных бэкенд-архитектур до реактивных веб-экосистем под ключ:
+Специализируюсь на проектировании и разработке отказоустойчивых цифровых систем, высоконагруженного бэкенда и комплексных веб-платформ под ключ:
 
-- 🏎️ **High-Load Backend & Microservices**: Проектирование API, распределенные очереди, отказоустойчивость при 100K+ RPS (Python, FastAPI, NestJS, Go, Redis, Kafka).
-- 🛡️ **Cybersecurity & Anti-Fraud**: Защита от DDoS/брутфорса, Rate Limiting, санитизация данных, RBAC-безопасность.
-- 🎨 **Next-Gen UX & Frontend**: Интуитивные, продающие интерфейсы в стиле Apple/Linear на Next.js 16 и Tailwind.
-- 🚀 **Fullstack под ключ**: От первой строчки архитектуры до деплоя в Production, CI/CD пайплайнов и мониторинга 24/7.
+- **High-Load Backend & Microservices**: Проектирование REST/GraphQL/gRPC API, распределенные очереди задач, кэширование и оптимизация производительности (Python, FastAPI, Django, NestJS, Redis, PostgreSQL).
+- **Cybersecurity Suite**: Инфраструктурная защита от сетевых атак, Rate Limiting, санитизация входных данных, предотвращение утечек и RBAC-безопасность.
+- **Enterprise Frontend**: Высокопроизводительные интерфейсы на Next.js (App Router, Turbopack) и TailwindCSS.
+- **Fullstack под ключ**: От архитектурного проектирования и базы данных до CI/CD автоматизации, Docker-контейнеризации и мониторинга в Production.
 
 ---
 
-### 🌟 Избранные коммерческие кейсы & Разработки
+### Избранные проекты & Архитектурные кейсы
 
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🎓 OmniLang Academy & EdTech SaaS</h3>
+      <h3 align="center">OmniLang Academy & EdTech SaaS</h3>
       <p align="center">
-        Масштабируемая цифровая экосистема для языковых школ и онлайн-академий.
+        Цифровая экосистема и платформа управления для языковых академий.
       </p>
       <ul>
-        <li><strong>5 рабочих пространств</strong>: Директор (финансы/выручка), CRM-воронка, Журнал, Преподаватель, Дневник студента</li>
-        <li><strong>LogBook & MyStat</strong>: Учебные пары по времени, отметка присутствия за 1 клик, 12-балльная шкала и коины 💎</li>
-        <li><strong>CEFR Diagnostic Engine</strong>: Интерактивный тест уровня с матрицей 4 компетенций и генерацией PDF-сертификата</li>
+        <li><strong>5 изолированных ролей</strong>: Директор (финансовая аналитика), CRM-воронка продаж, Учебный журнал, Преподаватель, Личный кабинет студента</li>
+        <li><strong>LogBook & MyStat</strong>: Учебные пары по времени, журнал посещаемости в один клик, 12-балльная шкала оценивания и геймификация</li>
+        <li><strong>CEFR Diagnostic Engine</strong>: Диагностика уровня языка с анализом 4 ключевых компетенций и выдачей сертификата</li>
       </ul>
       <p align="center">
         <code>Next.js 16</code> • <code>NestJS</code> • <code>PostgreSQL</code> • <code>Prisma</code> • <code>Zustand</code>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🛡️ ApexGuard Cyber-Security Gateway</h3>
+      <h3 align="center">ApexGuard Security Gateway</h3>
       <p align="center">
-        Высокоскоростной защитный шлюз и антибот-прокси для микросервисных систем.
+        Высокопроизводительный шлюз безопасности и антибот-прокси.
       </p>
       <ul>
-        <li>Алгоритм Sliding Window Rate Limiting (120 req/min) на базе Redis</li>
-        <li>Интеллектуальная фильтрация SQLi, XSS, Path Traversal и Bad Bots</li>
-        <li>Zero-Trust JWT аутентификация и автоблокировка брутфорс-атак</li>
+        <li>Sliding Window Rate Limiting (120 req/min) на базе Redis</li>
+        <li>Автоматическая фильтрация SQLi, XSS, Path Traversal и парсинг бот-сигнатур</li>
+        <li>Zero-Trust JWT аутентификация и защита от подбора паролей</li>
       </ul>
       <p align="center">
         <code>FastAPI</code> • <code>Redis</code> • <code>Docker</code> • <code>Nginx</code> • <code>PyTest</code>
@@ -65,28 +64,28 @@
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">💳 SavagePay Fintech Engine</h3>
+      <h3 align="center">SavagePay Fintech Engine</h3>
       <p align="center">
-        Мультивалютный платежный микросервис с поддержкой Kaspi, Stripe и QR.
+        Мультивалютный платежный микросервис с обработкой транзакций.
       </p>
       <ul>
-        <li>Гарантия идемпотентности транзакций (Idempotency-Key)</li>
-        <li>Асинхронная доставка Webhook-уведомлений с экспоненциальным Retry</li>
-        <li>Генерация фискальных чеков и авто-инвойсинг в PDF</li>
+        <li>Гарантированная идемпотентность финансовых операций (Idempotency-Key)</li>
+        <li>Асинхронный диспетчер Webhook-событий с экспоненциальным Retry</li>
+        <li>Автоматическая генерация фискальных документов и счетов в PDF</li>
       </ul>
       <p align="center">
         <code>Python</code> • <code>Celery</code> • <code>PostgreSQL</code> • <code>RabbitMQ</code>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">📊 PulseMetric Realtime Streamer</h3>
+      <h3 align="center">PulseMetric Realtime Streamer</h3>
       <p align="center">
-        WebSocket-платформа для стриминга бизнес-метрик и телеметрии в реальном времени.
+        WebSocket-платформа для стриминга бизнес-метрик и телеметрии.
       </p>
       <ul>
         <li>Двусторонний обмен данными через WebSockets / Socket.io</li>
-        <li>Экспорт аналитических отчетов в Excel/CSV с UTF-8 BOM</li>
-        <li>Реактивный UI с Dark/Light темой и графиками высокой плотности</li>
+        <li>Экспорт аналитических реестров в Excel/CSV с кодировкой UTF-8 BOM</li>
+        <li>Интерфейс с поддержкой Dark/Light режимов и графиками высокой плотности</li>
       </ul>
       <p align="center">
         <code>TypeScript</code> • <code>Socket.io</code> • <code>Next.js</code> • <code>Chart.js</code>
@@ -97,11 +96,11 @@
 
 ---
 
-### 🧠 Арсенал технологий
+### Технологический стек
 
 <div align="center">
 
-#### ⚙️ Backend & High-Load Architecture
+#### Backend & Architecture
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
@@ -113,7 +112,7 @@
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 </p>
 
-#### 🌐 Frontend & Modern Web
+#### Frontend & Web
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -121,7 +120,7 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
-#### 🚀 DevOps & Инфраструктура
+#### DevOps & Infrastructure
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
@@ -133,7 +132,7 @@
 
 ---
 
-### 📊 GitHub Activity & Stats
+### GitHub Activity & Statistics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=IceMelisa&show_icons=true&theme=radical&hide_border=true&title_color=76ff03&icon_color=00e676" height="160" />
@@ -142,13 +141,11 @@
 
 ---
 
-### 🤝 Давайте создавать сильные проекты вместе!
+### Контакты & Сотрудничество
 
-Если вам нужен **сильный технический партнер**, способный превратить сложную идею в масштабируемый и надежный IT-продукт:
-
-- 💬 **Telegram**: [@your_telegram](https://t.me/your_telegram)
-- 📧 **Email**: [your-email@example.com](mailto:your-email@example.com)
-- 📍 **Формат**: Казахстан / Remote Worldwide
+- **Telegram**: [@your_telegram](https://t.me/your_telegram)
+- **Email**: [your-email@example.com](mailto:your-email@example.com)
+- **Формат**: Remote (Казахстан / Worldwide)
 
 <div align="center">
   <p><strong>CÓDIGO SALVAJE © 2026 • CÓDIGO SIN LÍMITES | IDEAS SALVAJES | RESULTADOS REALES</strong></p>
