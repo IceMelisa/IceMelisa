@@ -145,8 +145,8 @@ I specialize in designing and engineering mission-critical digital systems, high
 
 Available for technical leadership, high-load backend engineering, enterprise web development, and digital product consulting:
 
-- **Telegram**: [@your_telegram](https://t.me/your_telegram)
-- **Email**: [your-email@example.com](mailto:your-email@example.com)
+- **Telegram**: (https://t.me/DEV_ONEmore)
+- **Email**: (mailto:Kesha3443@gmail.com)
 - **Engagement Model**: Remote / Worldwide Contracts
 
 ---
