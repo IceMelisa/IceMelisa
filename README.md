@@ -7,7 +7,7 @@
   <p><em>Limitless Code &bull; Savage Ideas &bull; Real Results</em></p>
 
   <p align="center">
-    <a href="https://t.me/your_telegram"><img src="https://img.shields.io/badge/Telegram-Contact_in_TG-00E676?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d11" /></a>
+    <a href="https://t.me/codig_salv"><img src="https://img.shields.io/badge/Telegram-Contact_in_TG-00E676?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d11" /></a>
     <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Discuss_Project-76FF03?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d0d11" /></a>
     <a href="https://github.com/IceMelisa"><img src="https://img.shields.io/badge/GitHub-IceMelisa-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=0d0d11" /></a>
   </p>
